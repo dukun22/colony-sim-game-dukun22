@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Koloni Nusantara — an original Indonesian archipelago colony sim: 12 buildings, 8 resources, 8 missions, day/night cycle, 5 random events, a living island.">
+<title>Koloni Nusantara — 12 gedung, 8 misi, 5 bencana</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #140f08;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    display: block;
+    background: #0e7490;
+    box-shadow: 0 0 60px rgba(245, 158, 11, 0.15);
+  }
+  #status {
+    position: fixed;
+    left: 50%;
+    bottom: 8px;
+    transform: translateX(-50%);
+    color: #e7d29a;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    opacity: 0.8;
+    user-select: none;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" aria-live="polite">Koloni Nusantara — klik untuk mulai</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
